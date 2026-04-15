@@ -1,0 +1,86 @@
+body { 
+    font-family: Arial, sans-serif; 
+    background-color: #f0f0f0; 
+    margin: 0;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.app-container { 
+    width: 360px; 
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #bbb;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+h2 { 
+    text-align: center;
+    font-size: 22px;
+    margin-top: 0;
+    color: #333;
+}
+
+.form-group { 
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+input { 
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+input:focus { 
+    border-color: #888; 
+}
+
+button.add-btn { 
+    cursor: pointer;
+    background: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+button.add-btn:hover {
+    background: #e0e0e0;
+}
+
+.router-card { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 4px;
+    border-bottom: 1px solid #eee;
+}
+
+.status-btn { 
+    background: #fff;
+    border: 1px solid #999;
+    padding: 4px 12px;
+    cursor: pointer;
+    font-size: 13px;
+    min-width: 60px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.on { 
+    color: green; 
+    border-color: green;
+    background-color: #e6ffea;
+}
+
+.off { 
+    color: darkred; 
+    border-color: darkred;
+    background-color: #fff5f5;
+}
