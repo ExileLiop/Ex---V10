@@ -2,4 +2,4 @@
 
 2.npm start
 
-3.Відкрити файл //index.html// у браузері.
+3.Відкрити файл //index.html// права кропка миші та обрати //Open with Live Server//.

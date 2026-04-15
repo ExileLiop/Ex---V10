@@ -37,9 +37,7 @@ input {
     outline: none;
 }
 
-input:focus { 
-    border-color: #888; 
-}
+input:focus { border-color: #888; }
 
 button.add-btn { 
     cursor: pointer;
@@ -50,9 +48,7 @@ button.add-btn {
     font-weight: bold;
 }
 
-button.add-btn:hover {
-    background: #e0e0e0;
-}
+button.add-btn:hover { background: #e0e0e0; }
 
 .router-card { 
     display: flex;
